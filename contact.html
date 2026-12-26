@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Fedi Chiha</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <h1>Fedi Chiha, mon site personnel</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="parcours.html">Parcours</a></li>
+        <li><a href="competences.html">Compétences</a></li>
+        <li><a href="experiences.html">Expériences</a></li>
+        <li><a href="evenements.html">Événements</a></li>
+        <li><a href="projets.html">Matières et projets</a></li>
+        <li><a href="passions.html">Passions</a></li>
+        <li><a href="quiz.html">Quiz</a></li>
+        <li><a href="contact.html" class="actif" aria-current="page">Contact</a></li>
+        <li><a href="temoignage.html">Témoignage</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <h2>Contact</h2>
+    <form action="mailto:votre.email@example.com" method="post" enctype="text/plain">
+      <fieldset>
+        <legend>Envoyez-moi un email</legend>
+        <label for="nom">Nom</label>
+        <input type="text" id="nom" name="Nom" required>
+        <label for="email">Votre email</label>
+        <input type="email" id="email" name="Email" required>
+        <label for="sujet">Sujet</label>
+        <input type="text" id="sujet" name="Sujet" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="Message" rows="6" required></textarea>
+        <button type="submit">Envoyer</button>
+      </fieldset>
+    </form>
+  </main>
+  <footer>
+    <p>&copy; 2026 Fedi Chiha, mini-projet Programmation Web I, IIT</p>
+  </footer>
+</body>
+</html>
